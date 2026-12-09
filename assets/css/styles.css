@@ -1362,6 +1362,16 @@ button {
   color: var(--gold);
 }
 
+.contact-address {
+  align-items: flex-start !important;
+  line-height: 1.65;
+}
+
+.contact-address .icon {
+  margin-top: 3px;
+  flex: none;
+}
+
 .footer-bottom {
   display: flex;
   align-items: center;
