@@ -655,15 +655,6 @@ a.float-card:focus-visible {
   outline-offset: 3px;
 }
 
-.float-arrow {
-  width: 16px;
-  height: 16px;
-  margin-inline-start: auto;
-  flex: none;
-  color: var(--navy);
-  opacity: 0.55;
-}
-
 .float-course {
   inset-block-end: 8%;
   inset-inline-end: -14px;
