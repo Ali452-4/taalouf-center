@@ -576,13 +576,20 @@ button {
 
 .poster-frame {
   position: relative;
+  display: block;
   width: min(396px, 82%);
   padding: 10px;
   border-radius: 26px;
   background: #fff;
   box-shadow: 0 44px 90px -34px rgba(7, 24, 56, 0.55), 0 0 0 1px rgba(16, 48, 112, 0.06);
   transform: rotate(-3deg);
+  text-decoration: none;
   transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.55s ease;
+}
+
+.poster-frame:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
 }
 
 .poster-frame:hover {
